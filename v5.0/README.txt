@@ -1,0 +1,2 @@
+You now only need a 64-bit version of Windows to run the application. 
+Additionally, support has been added: if you drop a .txt file onto the executable, the program will interpret its structure and automatically generate the final file.
