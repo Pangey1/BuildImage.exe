@@ -1,0 +1,1 @@
+You now need a 64-bit version of Windows to run the application; additionally, a bug related to video decompilation has been fixed, and the audio marker has been corrected.
